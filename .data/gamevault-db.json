@@ -1,0 +1,907 @@
+{
+  "games": [
+    {
+      "id": "game-onimusha-way-of-the-sword",
+      "slug": "onimusha-way-of-the-sword",
+      "title": "Onimusha: Way of the Sword",
+      "subtitle": "Standard Digital Edition",
+      "description": "Wield the Oni Gauntlet across a supernatural Edo-era Kyoto overrun by Genma fiends. Master decisive blade parries, soul-absorption counters, and visceral swordplay in this flagship action release.",
+      "genre": "Action",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "priceNgn": 74500,
+      "discountPercent": 10,
+      "stockCount": 250,
+      "isAvailable": true,
+      "coverImage": "/assets/aistudio/image_c0427ad0.png",
+      "screenshots": [
+        "/assets/aistudio/image_c0427ad0.png"
+      ],
+      "trailerUrl": "",
+      "developer": "Capcom",
+      "publisher": "Capcom",
+      "releaseDate": "2026-10-16",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "processor": "Intel Core i5-10600 / AMD Ryzen 5 3600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 2060 / Radeon RX 5700",
+          "storage": "65 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i7-12700K / AMD Ryzen 7 5800X",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 3070 / Radeon RX 6800 XT",
+          "storage": "65 GB NVMe SSD"
+        }
+      },
+      "collections": [
+        "bestSeller",
+        "featured",
+        "newRelease",
+        "trending"
+      ],
+      "downloadInfo": {
+        "method": "authorized_link",
+        "authorizedUrl": "https://www.capcom-games.com/onimusha/wayofthesword/en-us/",
+        "fileSize": "65.0 GB (Authorized Platform Key)",
+        "version": "v1.0.0",
+        "licenseNotes": "Authorized digital key & official publisher distribution portal."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-10-16T10:00:00.000Z",
+      "updatedAt": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "id": "game-beast-of-reincarnation",
+      "slug": "beast-of-reincarnation",
+      "title": "Beast of Reincarnation",
+      "subtitle": "Digital Launch Edition",
+      "description": "Traverse a blighted post-apocalyptic Japan alongside your canine companion Koo as Emma the Sealer. Blend fluid katana combat with tactical companion skills to restore a fractured world.",
+      "genre": "RPG",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "priceNgn": 69000,
+      "discountPercent": 0,
+      "stockCount": 200,
+      "isAvailable": true,
+      "coverImage": "/assets/aistudio/image_765e9091.png",
+      "screenshots": [
+        "/assets/aistudio/image_765e9091.png"
+      ],
+      "trailerUrl": "",
+      "developer": "Game Freak",
+      "publisher": "Fictions",
+      "releaseDate": "2026-11-06",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "processor": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 2060 / Radeon RX 5600 XT",
+          "storage": "55 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i7-13700 / AMD Ryzen 7 7700",
+          "memory": "32 GB RAM",
+          "graphics": "NVIDIA RTX 4060 Ti / Radeon RX 7700 XT",
+          "storage": "55 GB NVMe SSD"
+        }
+      },
+      "collections": [
+        "bestSeller",
+        "featured",
+        "newRelease",
+        "recommended"
+      ],
+      "downloadInfo": {
+        "method": "authorized_link",
+        "authorizedUrl": "https://store.playstation.com/",
+        "fileSize": "55.0 GB (Authorized Platform Key)",
+        "version": "v1.0.0",
+        "licenseNotes": "Authorized digital key & official console/PC storefront redemption."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-11-06T10:00:00.000Z",
+      "updatedAt": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "id": "game-eclipse-vanguard",
+      "slug": "eclipse-vanguard-citadel-edition",
+      "title": "Eclipse Vanguard",
+      "subtitle": "Citadel Edition",
+      "description": "Stand watch over the fractured Obsidian Citadel in a deliberate, tactical action RPG. Master stance-based blade combat, forge runic wards, and reclaim five drowned districts solo or in seamless co-op.",
+      "genre": "RPG",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "priceNgn": 32500,
+      "discountPercent": 20,
+      "stockCount": 150,
+      "isAvailable": true,
+      "coverImage": "/src/assets/images/hero_eclipse_vanguard_1797071758237.jpg",
+      "screenshots": [
+        "/src/assets/images/hero_eclipse_vanguard_1797071758237.jpg",
+        "/src/assets/images/cover_aether_chronicles_1797071759627.jpg"
+      ],
+      "trailerUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
+      "developer": "Northgate Interactive",
+      "publisher": "GameVault Publishing",
+      "releaseDate": "2026-10-18",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit / SteamOS 3",
+          "processor": "AMD Ryzen 5 3600 / Intel Core i5-10400",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA GTX 1660 Ti / Radeon RX 5600 XT",
+          "storage": "48 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "AMD Ryzen 7 5800X / Intel Core i7-12700K",
+          "memory": "32 GB RAM",
+          "graphics": "NVIDIA RTX 3070 / Radeon RX 6800",
+          "storage": "48 GB NVMe SSD"
+        }
+      },
+      "collections": [
+        "featured",
+        "bestSeller",
+        "trending",
+        "discounted"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-eclipse-vanguard",
+        "fileSize": "42.6 GB (Digital Installer + License)",
+        "version": "v1.4.2",
+        "licenseNotes": "Authorized DRM-free GameVault digital build & cross-platform activation manifest."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-10-18T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-aether-chronicles",
+      "slug": "aether-chronicles-sunken-spires",
+      "title": "Aether Chronicles",
+      "subtitle": "The Sunken Spires",
+      "description": "Chart an ancient drowned archipelago armed with an engraved prism lantern and acoustic grappling gear. Uncover lost cartography in an atmospheric, puzzle-rich adventure built for explorer-minded players.",
+      "genre": "Adventure",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Nintendo Switch"
+      ],
+      "priceNgn": 18500,
+      "discountPercent": 15,
+      "stockCount": 240,
+      "isAvailable": true,
+      "coverImage": "/src/assets/images/cover_aether_chronicles_1797071759627.jpg",
+      "screenshots": [
+        "/src/assets/images/cover_aether_chronicles_1797071759627.jpg",
+        "/src/assets/images/cover_hollow_moor_1797071758147.jpg"
+      ],
+      "trailerUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
+      "developer": "Meridian Folio Studio",
+      "publisher": "GameVault Publishing",
+      "releaseDate": "2026-11-04",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit / macOS 14",
+          "processor": "Intel Core i3-10100 / Ryzen 3 3300X",
+          "memory": "8 GB RAM",
+          "graphics": "NVIDIA GTX 1060 / Radeon RX 580",
+          "storage": "22 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i5-12400 / Ryzen 5 5600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 3060 / Radeon RX 6600 XT",
+          "storage": "22 GB SSD"
+        }
+      },
+      "collections": [
+        "featured",
+        "newRelease",
+        "recommended",
+        "discounted"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-aether-chronicles",
+        "fileSize": "18.4 GB (Digital Installer + License)",
+        "version": "v1.1.0",
+        "licenseNotes": "Authorized digital license and offline-capable installer manifest."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-11-04T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-apex-veloce",
+      "slug": "apex-veloce-gt-series",
+      "title": "Apex Veloce GT",
+      "subtitle": "Endurance World Series",
+      "description": "Precision motorsport simulation featuring real-time standing-water hydroplaning, brake-duct thermal modeling, and 24-hour endurance pit telemetry across 18 international circuits.",
+      "genre": "Racing",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "priceNgn": 29000,
+      "discountPercent": 25,
+      "stockCount": 180,
+      "isAvailable": true,
+      "coverImage": "/src/assets/images/cover_apex_veloce_1797071758819.jpg",
+      "screenshots": [
+        "/src/assets/images/cover_apex_veloce_1797071758819.jpg",
+        "/src/assets/images/hero_eclipse_vanguard_1797071758237.jpg"
+      ],
+      "trailerUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
+      "developer": "Strada Telemetry Works",
+      "publisher": "Apex Motorsport Digital",
+      "releaseDate": "2026-09-22",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "processor": "Intel Core i5-9600K / Ryzen 5 3600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 2060 / Radeon RX 5700",
+          "storage": "60 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i7-13700K / Ryzen 7 7700X",
+          "memory": "32 GB RAM",
+          "graphics": "NVIDIA RTX 4070 / Radeon RX 7800 XT",
+          "storage": "60 GB NVMe SSD"
+        }
+      },
+      "collections": [
+        "featured",
+        "bestSeller",
+        "discounted",
+        "trending"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-apex-veloce",
+        "fileSize": "54.2 GB (PC Build + Console Key)",
+        "version": "v2.0.4",
+        "licenseNotes": "Includes direct wheel-telemetry PC client & verified platform redemption code."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-09-22T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-starforge-command",
+      "slug": "starforge-command-4x",
+      "title": "Starforge Command",
+      "subtitle": "Orbital Hegemony",
+      "description": "Architect orbital supply chains, negotiate asymmetric treaties, and direct Newtonian fleet engagements across a persistent sector map of 400 star systems.",
+      "genre": "Strategy",
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "priceNgn": 24000,
+      "discountPercent": 0,
+      "stockCount": 300,
+      "isAvailable": true,
+      "coverImage": "/src/assets/images/cover_starforge_command_1797071760027.jpg",
+      "screenshots": [
+        "/src/assets/images/cover_starforge_command_1797071760027.jpg"
+      ],
+      "trailerUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
+      "developer": "Kepler Foundry",
+      "publisher": "Kepler Interactive",
+      "releaseDate": "2026-11-28",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit / Linux",
+          "processor": "AMD Ryzen 5 3600 / Intel Core i5-10400",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA GTX 1650 / Radeon RX 570",
+          "storage": "28 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit / Linux",
+          "processor": "AMD Ryzen 7 7800X3D / Intel Core i7-13700",
+          "memory": "32 GB RAM",
+          "graphics": "NVIDIA RTX 3060 Ti / Radeon RX 6700 XT",
+          "storage": "28 GB SSD"
+        }
+      },
+      "collections": [
+        "newRelease",
+        "recommended",
+        "trending"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-starforge-command",
+        "fileSize": "24.8 GB (Windows/Linux Installer)",
+        "version": "v1.0.9",
+        "licenseNotes": "Authorized standalone build with mod workshop manifest."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-11-28T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-ironclad-pitch",
+      "slug": "ironclad-pitch-26",
+      "title": "Ironclad Pitch 26",
+      "subtitle": "Continental Club Edition",
+      "description": "Authentic 11v11 football simulation powered by volumetric ball aerodynamics, dynamic rain-soaked turf drag, and deep multi-season Continental Club & Academy career management.",
+      "genre": "Football and Sports",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Nintendo Switch"
+      ],
+      "priceNgn": 36000,
+      "discountPercent": 10,
+      "stockCount": 220,
+      "isAvailable": true,
+      "coverImage": "/src/assets/images/cover_ironclad_pitch_1797071757766.jpg",
+      "screenshots": [
+        "/src/assets/images/cover_ironclad_pitch_1797071757766.jpg"
+      ],
+      "trailerUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
+      "developer": "Albion Pitch Lab",
+      "publisher": "Matchday Digital",
+      "releaseDate": "2026-09-14",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "processor": "Intel Core i5-8400 / Ryzen 5 2600",
+          "memory": "12 GB RAM",
+          "graphics": "NVIDIA GTX 1060 / Radeon RX 580",
+          "storage": "45 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i5-12600K / Ryzen 5 5600X",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 3060 / Radeon RX 6600 XT",
+          "storage": "45 GB SSD"
+        }
+      },
+      "collections": [
+        "featured",
+        "bestSeller",
+        "discounted"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-ironclad-pitch",
+        "fileSize": "41.0 GB (Multi-Platform License)",
+        "version": "v26.3.1",
+        "licenseNotes": "Authorized digital club edition with seasonal squad sync."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-09-14T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-hollow-moor",
+      "slug": "hollow-moor-beacon-keeper",
+      "title": "Hollow Moor",
+      "subtitle": "The Beacon Keeper",
+      "description": "Maintain a failing nineteenth-century coastal lighthouse while acoustic anomalies prowl the fog outside. Balance kerosene reserves, Morse transmissions, and sanity in this tactile survival horror.",
+      "genre": "Horror",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Nintendo Switch"
+      ],
+      "priceNgn": 14500,
+      "discountPercent": 30,
+      "stockCount": 400,
+      "isAvailable": true,
+      "coverImage": "/src/assets/images/cover_hollow_moor_1797071758147.jpg",
+      "screenshots": [
+        "/src/assets/images/cover_hollow_moor_1797071758147.jpg"
+      ],
+      "trailerUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ",
+      "developer": "Blackrock Audio & Games",
+      "publisher": "GameVault Publishing",
+      "releaseDate": "2026-10-30",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "processor": "Intel Core i3-10100 / Ryzen 3 3100",
+          "memory": "8 GB RAM",
+          "graphics": "NVIDIA GTX 1050 Ti / Radeon RX 560",
+          "storage": "16 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i5-11400 / Ryzen 5 3600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 2060 / Radeon RX 5700",
+          "storage": "16 GB SSD"
+        }
+      },
+      "collections": [
+        "discounted",
+        "trending",
+        "recommended"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-hollow-moor",
+        "fileSize": "14.2 GB (Authorized Digital Package)",
+        "version": "v1.2.0",
+        "licenseNotes": "DRM-free horror anthology build + spatial audio pack."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-10-30T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-openarena-vault",
+      "slug": "xonotic-arena-open-edition",
+      "title": "Xonotic: Vault Arena",
+      "subtitle": "Free Open-Source Competitive Shooter",
+      "description": "High-velocity arena shooter built on an open-source Quake-derived engine. Features crisp air-strafe movement, 9 balanced energy & ballistic weapons, dedicated server support, and zero microtransactions.",
+      "genre": "Shooting",
+      "platforms": [
+        "PC"
+      ],
+      "priceNgn": 0,
+      "discountPercent": 0,
+      "stockCount": 999,
+      "isAvailable": true,
+      "coverImage": "svg:shooting",
+      "screenshots": [],
+      "trailerUrl": "",
+      "developer": "Team Xonotic Contributors",
+      "publisher": "Open-Source GPLv2 Distribution",
+      "releaseDate": "2026-08-05",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 / Linux / macOS",
+          "processor": "Dual-Core 2.4 GHz CPU",
+          "memory": "4 GB RAM",
+          "graphics": "OpenGL 3.2 Compatible GPU",
+          "storage": "2 GB Drive Space"
+        },
+        "recommended": {
+          "os": "Windows 11 / Ubuntu 24.04",
+          "processor": "Quad-Core 3.4 GHz CPU",
+          "memory": "8 GB RAM",
+          "graphics": "NVIDIA GTX 1050 / Radeon RX 560",
+          "storage": "2 GB SSD"
+        }
+      },
+      "collections": [
+        "trending",
+        "recommended"
+      ],
+      "downloadInfo": {
+        "method": "authorized_link",
+        "authorizedUrl": "https://xonotic.org/download/",
+        "fileSize": "1.2 GB (Official Open-Source Release)",
+        "version": "0.8.6",
+        "licenseNotes": "Official GPLv2 open-source game release distributed via Xonotic.org."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-08-05T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-iron-katana",
+      "slug": "kurogane-duel-tournament",
+      "title": "Kurogane Duel",
+      "subtitle": "Tournament Fighting Edition",
+      "description": "Precision 2.5D weapon fighter featuring rollback netcode, frame-data training overlays, 14 distinct martial styles, and cross-region ranked brackets.",
+      "genre": "Fighting",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "priceNgn": 21000,
+      "discountPercent": 15,
+      "stockCount": 95,
+      "isAvailable": true,
+      "coverImage": "svg:fighting",
+      "screenshots": [],
+      "trailerUrl": "",
+      "developer": "Tetsu Frame Studio",
+      "publisher": "Dojo Digital",
+      "releaseDate": "2026-11-12",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "processor": "Intel Core i5-8400 / Ryzen 5 2600",
+          "memory": "8 GB RAM",
+          "graphics": "NVIDIA GTX 1060 / Radeon RX 580",
+          "storage": "20 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i5-12400 / Ryzen 5 5600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 3060 / Radeon RX 6600",
+          "storage": "20 GB SSD"
+        }
+      },
+      "collections": [
+        "newRelease",
+        "discounted"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-iron-katana",
+        "fileSize": "19.5 GB (Tournament Client)",
+        "version": "v1.3.0",
+        "licenseNotes": "Authorized rollback-netcode fighter license key & launcher."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-11-12T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-aero-grid-sim",
+      "slug": "skyline-transit-architect",
+      "title": "Skyline Transit Sim",
+      "subtitle": "Metropolitan Logistics",
+      "description": "Engineer high-capacity rail corridors, coastal shipping lanes, and renewable microgrids for growing African & global megacities with realistic commuter demand simulation.",
+      "genre": "Simulation",
+      "platforms": [
+        "PC",
+        "Nintendo Switch"
+      ],
+      "priceNgn": 16500,
+      "discountPercent": 0,
+      "stockCount": 160,
+      "isAvailable": true,
+      "coverImage": "svg:simulation",
+      "screenshots": [],
+      "trailerUrl": "",
+      "developer": "Civic Mesh Interactive",
+      "publisher": "GameVault Publishing",
+      "releaseDate": "2026-10-03",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit / macOS 13",
+          "processor": "Intel Core i5-10400 / Ryzen 5 3600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA GTX 1650 / Radeon RX 570",
+          "storage": "12 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i7-12700 / Ryzen 7 5800X",
+          "memory": "32 GB RAM",
+          "graphics": "NVIDIA RTX 3060 Ti / Radeon RX 6700 XT",
+          "storage": "12 GB SSD"
+        }
+      },
+      "collections": [
+        "recommended",
+        "bestSeller"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-aero-grid-sim",
+        "fileSize": "10.8 GB (Windows/macOS Package)",
+        "version": "v1.5.1",
+        "licenseNotes": "Authorized simulation build with sandbox scenario editor."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-10-03T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-valkyrie-protocol",
+      "slug": "valkyrie-protocol-breach",
+      "title": "Valkyrie Protocol",
+      "subtitle": "Zero-G Breach Edition",
+      "description": "Execute coordinated 3-person infiltration contracts aboard decommissioned orbital elevators. Features destructible bulkheads, kinetic grappling, and offline bot-squad command.",
+      "genre": "Action",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "priceNgn": 27500,
+      "discountPercent": 20,
+      "stockCount": 140,
+      "isAvailable": true,
+      "coverImage": "svg:action",
+      "screenshots": [],
+      "trailerUrl": "",
+      "developer": "Orbital Vector Studio",
+      "publisher": "VectorWorks",
+      "releaseDate": "2026-12-01",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "processor": "Intel Core i5-10400 / Ryzen 5 3600",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 2060 / Radeon RX 5600 XT",
+          "storage": "38 GB SSD"
+        },
+        "recommended": {
+          "os": "Windows 11 64-bit",
+          "processor": "Intel Core i7-13700K / Ryzen 7 7700X",
+          "memory": "16 GB RAM",
+          "graphics": "NVIDIA RTX 4060 Ti / Radeon RX 7700 XT",
+          "storage": "38 GB NVMe SSD"
+        }
+      },
+      "collections": [
+        "newRelease",
+        "trending",
+        "discounted"
+      ],
+      "downloadInfo": {
+        "method": "direct_archive",
+        "authorizedUrl": "/api/library/download/game-valkyrie-protocol",
+        "fileSize": "36.4 GB (Digital Build)",
+        "version": "v1.0.2",
+        "licenseNotes": "Authorized digital action title with dedicated LAN/online coop manifest."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-luanti-sandbox",
+      "slug": "luanti-open-voxel-world",
+      "title": "Luanti Voxel Engine",
+      "subtitle": "Free Open-Source Sandbox",
+      "description": "Infinite open-source voxel crafting and modding platform. Build sprawling circuits, explore community survival worlds, or host private multiplayer realms with Lua scripting.",
+      "genre": "Adventure",
+      "platforms": [
+        "PC"
+      ],
+      "priceNgn": 0,
+      "discountPercent": 0,
+      "stockCount": 999,
+      "isAvailable": true,
+      "coverImage": "svg:sandbox",
+      "screenshots": [],
+      "trailerUrl": "",
+      "developer": "Luanti Core Contributors",
+      "publisher": "Open-Source LGPLv2.1 Distribution",
+      "releaseDate": "2026-07-10",
+      "systemRequirements": {
+        "minimum": {
+          "os": "Windows 10 / Linux / macOS",
+          "processor": "Dual-Core 2.0 GHz",
+          "memory": "2 GB RAM",
+          "graphics": "OpenGL 2.1 Compatible",
+          "storage": "500 MB Drive Space"
+        },
+        "recommended": {
+          "os": "Windows 11 / Linux",
+          "processor": "Quad-Core 3.0 GHz",
+          "memory": "8 GB RAM",
+          "graphics": "NVIDIA GTX 1050 / Integrated Radeon",
+          "storage": "2 GB SSD"
+        }
+      },
+      "collections": [
+        "recommended"
+      ],
+      "downloadInfo": {
+        "method": "authorized_link",
+        "authorizedUrl": "https://www.luanti.org/downloads/",
+        "fileSize": "85 MB (Official Open-Source Build)",
+        "version": "5.10.0",
+        "licenseNotes": "Official LGPLv2.1 open-source distribution via Luanti.org."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-07-10T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "game-chrono-collectors",
+      "slug": "chrono-drift-founders-vault",
+      "title": "Chrono Drift Founders",
+      "subtitle": "Limited Physical-Digital Key",
+      "description": "Numbered collector release including serialized soundtrack vinyl code and early-access season pass. Currently awaiting next publisher key allocation batch.",
+      "genre": "RPG",
+      "platforms": [
+        "PlayStation",
+        "Nintendo Switch"
+      ],
+      "priceNgn": 48000,
+      "discountPercent": 0,
+      "stockCount": 0,
+      "isAvailable": false,
+      "coverImage": "svg:collectors",
+      "screenshots": [],
+      "trailerUrl": "",
+      "developer": "Solstice Archive",
+      "publisher": "GameVault Publishing",
+      "releaseDate": "2026-06-15",
+      "systemRequirements": {
+        "minimum": {
+          "os": "PlayStation 5 / Nintendo Switch System OS",
+          "processor": "Console Native",
+          "memory": "Console Native",
+          "graphics": "Console Native",
+          "storage": "30 GB Console Storage"
+        },
+        "recommended": {
+          "os": "PlayStation 5 / Nintendo Switch OLED",
+          "processor": "Console Native",
+          "memory": "Console Native",
+          "graphics": "4K / Handheld Native",
+          "storage": "30 GB NVMe / microSD"
+        }
+      },
+      "collections": [
+        "bestSeller"
+      ],
+      "downloadInfo": {
+        "method": "license_key",
+        "authorizedUrl": "/api/library/download/game-chrono-collectors",
+        "fileSize": "30.0 GB (Console Voucher)",
+        "version": "v1.0.0",
+        "licenseNotes": "Limited batch publisher voucher — restocking notification available."
+      },
+      "ratingAvg": 0,
+      "reviewCount": 0,
+      "salesCount": 0,
+      "createdAt": "2026-06-15T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-action",
+      "name": "Action",
+      "slug": "action",
+      "description": "Fast-paced combat, parry-driven duels, and high-stakes campaigns."
+    },
+    {
+      "id": "cat-adventure",
+      "name": "Adventure",
+      "slug": "adventure",
+      "description": "Atmospheric exploration, narrative journeys, and puzzle realms."
+    },
+    {
+      "id": "cat-sports",
+      "name": "Football and Sports",
+      "slug": "football-and-sports",
+      "description": "Championship pitches, tactical club seasons, and competitive athletics."
+    },
+    {
+      "id": "cat-racing",
+      "name": "Racing",
+      "slug": "racing",
+      "description": "Precision circuit telemetry, endurance championships, and street circuits."
+    },
+    {
+      "id": "cat-fighting",
+      "name": "Fighting",
+      "slug": "fighting",
+      "description": "Frame-accurate arena brawls, rollback netcode, and tournament ladders."
+    },
+    {
+      "id": "cat-shooting",
+      "name": "Shooting",
+      "slug": "shooting",
+      "description": "Tactical squad operations, zero-gravity skirmishes, and arena shooters."
+    },
+    {
+      "id": "cat-simulation",
+      "name": "Simulation",
+      "slug": "simulation",
+      "description": "Deep systems engineering, aviation, orbital logistics, and city builders."
+    },
+    {
+      "id": "cat-strategy",
+      "name": "Strategy",
+      "slug": "strategy",
+      "description": "4X fleet command, turn-based tactics, and grand empire logistics."
+    },
+    {
+      "id": "cat-horror",
+      "name": "Horror",
+      "slug": "horror",
+      "description": "Psychological tension, coastal mysteries, and resource-scarce survival."
+    },
+    {
+      "id": "cat-rpg",
+      "name": "RPG",
+      "slug": "rpg",
+      "description": "Branching character builds, party tactics, and expansive open worlds."
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner-eclipse",
+      "title": "DOMAIN GAMES — Fall 2026 Showcase",
+      "subtitle": "Pre-order & track top Fall 2026 PS5 and multi-platform launches alongside instant digital releases.",
+      "ctaLabel": "Explore Featured Titles",
+      "targetGameId": "game-eclipse-vanguard",
+      "imageUrl": "/assets/aistudio/image_55886fc2.png",
+      "active": true
+    },
+    {
+      "id": "banner-veloce",
+      "title": "Apex Veloce GT Championship",
+      "subtitle": "Dynamic rain physics, laser-scanned alpine circuits, and cross-platform leaderboards.",
+      "ctaLabel": "View Racing Release",
+      "targetGameId": "game-apex-veloce",
+      "imageUrl": "/src/assets/images/cover_apex_veloce_1797071758819.jpg",
+      "active": true
+    }
+  ],
+  "coupons": [
+    {
+      "code": "VAULT10",
+      "discountPercent": 10,
+      "description": "10% off storewide orders over ₦10,000",
+      "active": true,
+      "minOrderNgn": 10000
+    },
+    {
+      "code": "NAIRA15",
+      "discountPercent": 15,
+      "description": "15% launch appreciation discount on orders over ₦20,000",
+      "active": true,
+      "minOrderNgn": 20000
+    }
+  ],
+  "users": [],
+  "orders": [],
+  "payments": [],
+  "reviews": [],
+  "communityPosts": [],
+  "supportTickets": [],
+  "adminBootstrapHash": null,
+  "adminBootstrapSalt": null,
+  "seedVersion": 2
+}

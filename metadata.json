@@ -1,0 +1,6 @@
+{
+  "name": "GameVault Store",
+  "description": "Digital video game marketplace for PC, PlayStation, Xbox, and Nintendo Switch with verified Paystack and Flutterwave checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
